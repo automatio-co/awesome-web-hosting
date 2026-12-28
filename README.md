@@ -43,13 +43,13 @@ Not sure where to start? Popular picks by use case:
 <!-- CATEGORY_STATS_START -->
 | Category | Services |
 |---|---:|
-| [🌐 Static Site Hosting](#-static-site-hosting) | 37 |
+| [🌐 Static Site Hosting](#-static-site-hosting) | 38 |
 | [🔧 Full-Stack Platforms](#-full-stack-platforms) | 40 |
 | [⚡ Serverless & Edge](#-serverless--edge) | 7 |
 | [☁️ VPS & Cloud Infrastructure](#-vps--cloud-infrastructure) | 8 |
 | [🎨 No-Code & Low-Code Builders](#-no-code--low-code-builders) | 16 |
 | [🧪 Indie & Hobby Projects](#-indie--hobby-projects) | 9 |
-| **Total** | **117** |
+| **Total** | **118** |
 <!-- CATEGORY_STATS_END -->
 
 ---
