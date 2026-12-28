@@ -6,9 +6,9 @@
 
 **Live reachability check for every service in [Free Web Hosting Gems](README.md).**
 
-![Reachable](https://img.shields.io/badge/Reachable-97%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-118-0366d6?style=for-the-badge)
+![Reachable](https://img.shields.io/badge/Reachable-97%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-119-0366d6?style=for-the-badge)
 
-🕒 Last checked **2026-12-28 03:16 UTC** · [← Back to the list](README.md)
+🕒 Last checked **2026-12-28 19:17 UTC** · [← Back to the list](README.md)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 | 🟢 Online | 🟡 Redirect | 🛡️ Blocked | 🔴 Offline | ⚠️ Error | ⏱️ Timeout | ❔ Unknown |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **112** | **0** | **3** | **0** | **3** | **0** | **0** |
+| **112** | **0** | **3** | **0** | **3** | **1** | **0** |
 
 ## 🚨 Needs Attention
 
@@ -32,11 +32,12 @@ These services did not return a clean response. Please verify before relying on 
 | [Drive to Web](https://drv.tw) | 🌐 Static Site Hosting | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
 | [Fenix Web Server](https://fenixwebserver.com) | 🔧 Full-Stack Platforms | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
 | [Raven Host](https://ravenhost.space) | 🔧 Full-Stack Platforms | ⚠️ Error | `000` | Could not connect (DNS, TLS or network failure), twice. Domain may be dead. |
+| [Telegra.ph](https://telegra.ph) | 🌐 Static Site Hosting | ⏱️ Timeout | `000` | No response within 20 seconds, twice. |
 
 ## 🗂️ By Category
 
 <details>
-<summary><b>🌐 Static Site Hosting</b> — ⚠️ 37/38 online</summary>
+<summary><b>🌐 Static Site Hosting</b> — ⚠️ 37/39 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
@@ -51,6 +52,7 @@ These services did not return a clean response. Please verify before relying on 
 | [Drive to Web](https://drv.tw) | ⚠️ Error | `000` |
 | [FileShare Pro](https://file-share-pro.com) | 🟢 Online | `200` |
 | [Framagit Pages](https://framagit.org) | 🟢 Online | `200` |
+| [GeminiLaunch](https://www.geminilaunch.com) | 🟢 Online | `200` |
 | [GitHub Pages](https://pages.github.com) | 🟢 Online | `200` |
 | [GitLab Pages](https://gitlab.com) | 🟢 Online | `200` |
 | [harvis.dev](https://harvis.dev) | 🟢 Online | `200` |
@@ -73,7 +75,7 @@ These services did not return a clean response. Please verify before relying on 
 | [Snapy](https://snapy.host) | 🟢 Online | `200` |
 | [statichost.eu](https://www.statichost.eu/pricing/) | 🟢 Online | `200` |
 | [Surge](https://surge.sh) | 🟢 Online | `200` |
-| [Telegra.ph](https://telegra.ph) | 🟢 Online | `200` |
+| [Telegra.ph](https://telegra.ph) | ⏱️ Timeout | `000` |
 | [Txti](https://txti.es) | 🟢 Online | `200` |
 | [Upfling](https://upfling.host) | 🟢 Online | `200` |
 | [Vercel](https://vercel.com) | 🟢 Online | `200` |
