@@ -71,6 +71,7 @@ HTML/CSS/JS, static site generators, docs, portfolios.
 | [Drive to Web](https://drv.tw) | Drive-based hosting. | Unlimited sites. |
 | [FileShare Pro](https://file-share-pro.com) | Upload an HTML file or PDF and get a link; guests comment on the page without an account. MCP server, REST API and CLI. | 50 files, 1 GB storage, 100 MB per file, badge on shared pages. |
 | [Framagit Pages](https://framagit.org) | OSS Git hosting. | Unlimited projects. |
+| [GeminiLaunch](https://www.geminilaunch.com) | Static hosting for AI-made pages: paste HTML or a React file, or upload a ZIP. MCP server. | 3 sites, 5 MB per site, HTTPS subdomain, small badge; free sites can be edited for 30 minutes, custom domains on paid plans; no card. |
 | [GitHub Pages](https://pages.github.com) | Publish a website directly from a GitHub repository. | Unlimited sites. |
 | [GitLab Pages](https://gitlab.com) | CI-based hosting. | Unlimited projects. |
 | [harvis.dev](https://harvis.dev) | Zero-setup static hosting: run npx harvis or drag a folder in and get a live URL in seconds. CLI, drag-and-drop, HTTP API and MCP server for AI agents; built-in form handling. | Free for small sites, no signup for first deploy. |
