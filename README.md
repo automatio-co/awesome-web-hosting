@@ -95,6 +95,7 @@ HTML/CSS/JS, static site generators, docs, portfolios.
 | [Surge](https://surge.sh) | CLI static deploy. | Unlimited sites. |
 | [Telegra.ph](https://telegra.ph) | Instant Markdown pages. | Unlimited posts. |
 | [Txti](https://txti.es) | Markdown pages. | Unlimited pages. |
+| [Upfling](https://upfling.host) | Static site hosting: paste HTML or upload files, a folder or a ZIP and get a live URL. REST API and MCP server for publishing from Claude, ChatGPT and other AI tools. | 2 sites, 25 MB storage, upfling.site subdomain; no card. |
 | [Vercel](https://vercel.com) | Deploy frontend apps built with Next.js or React. | Unlimited sites, 100 GB/mo bandwidth. |
 | [Webly](https://webly.ai) | Website hosting for AI agents: publish static files or a folder to a live URL from an agent over MCP or the helper script, with drafts, version history and forms. | 25 sites, 1 GB storage, 100 MB max file, webly.site subdomain only (custom domains on paid plans), Webly badge shown; no card. |
 
