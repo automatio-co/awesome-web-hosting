@@ -6,9 +6,9 @@
 
 **Live reachability check for every service in [Free Web Hosting Gems](README.md).**
 
-![Reachable](https://img.shields.io/badge/Reachable-97%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-117-0366d6?style=for-the-badge)
+![Reachable](https://img.shields.io/badge/Reachable-97%25-2ea44f?style=for-the-badge) ![Services](https://img.shields.io/badge/Services-118-0366d6?style=for-the-badge)
 
-🕒 Last checked **2026-12-27 17:46 UTC** · [← Back to the list](README.md)
+🕒 Last checked **2026-12-28 03:16 UTC** · [← Back to the list](README.md)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 | 🟢 Online | 🟡 Redirect | 🛡️ Blocked | 🔴 Offline | ⚠️ Error | ⏱️ Timeout | ❔ Unknown |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **111** | **0** | **3** | **0** | **3** | **0** | **0** |
+| **112** | **0** | **3** | **0** | **3** | **0** | **0** |
 
 ## 🚨 Needs Attention
 
@@ -36,7 +36,7 @@ These services did not return a clean response. Please verify before relying on 
 ## 🗂️ By Category
 
 <details>
-<summary><b>🌐 Static Site Hosting</b> — ⚠️ 36/37 online</summary>
+<summary><b>🌐 Static Site Hosting</b> — ⚠️ 37/38 online</summary>
 
 | Service | Status | HTTP |
 |---|---|:---:|
@@ -75,6 +75,7 @@ These services did not return a clean response. Please verify before relying on 
 | [Surge](https://surge.sh) | 🟢 Online | `200` |
 | [Telegra.ph](https://telegra.ph) | 🟢 Online | `200` |
 | [Txti](https://txti.es) | 🟢 Online | `200` |
+| [Upfling](https://upfling.host) | 🟢 Online | `200` |
 | [Vercel](https://vercel.com) | 🟢 Online | `200` |
 | [Webly](https://webly.ai) | 🟢 Online | `200` |
 
