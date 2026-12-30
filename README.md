@@ -121,6 +121,7 @@ Backends, databases, PHP, Docker, bots — anything that needs a running server.
 | [Dada Cloud](https://cloud.dada-tuda.ru/?utm_source=awesome_webhosting) | Git-push PaaS for Next.js, FastAPI, static & Docker, ruble-native billing for RU devs. | 1 app, 1 DB, 1GB, 1 domain. |
 | [Deplexo](https://deplexo.com) | PaaS hosting. | 1 app free. |
 | [Deployka](https://deployka.dev) | Telegram, Discord and WhatsApp bot and small Python/Node.js app hosting from a ZIP or GitHub, with HTTPS, logs and a persistent /data disk. | Free Nano: 1 project, 128 MB RAM, 256 MB disk, up to 30 days, no card; the slot is released after 7 idle days. |
+| [Eurobase Cloud](https://eurobase.dev) | European PaaS for Workers, Paketo containers, functions, SQLite D1, Durable Objects, R2 storage, and AI agent sandboxes. | Free (hard limits, no card): 2 projects, 1 custom domain, 3M Worker+Function req/mo (100k/day), 50 min Workers CPU, 1 GiB storage with unlimited R2/file egress, 3 DBs/project, 250 h active container time/mo, 2 h sandboxes/mo (size M). |
 | [FadeHost](https://fadehost.com/app-hosting/) | Discord and Telegram bot and app hosting with GitHub deploy. | 256 MB app, runs around the clock, web address sleeps when idle, no card. |
 | [Fenix Web Server](https://fenixwebserver.com) | Local-to-public. | Unlimited hosts. |
 | [Firebase](https://firebase.google.com) | Host web apps and connect them to a database. | 10 GB transfer. |
