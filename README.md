@@ -110,6 +110,7 @@ Backends, databases, PHP, Docker, bots — anything that needs a running server.
 
 | Service | Description | Free Tier Highlights |
 |---|---|---|
+| [ACLClouds](https://aclclouds.com/en/bots) | Discord bot hosting for Node.js and Python with a web console and live logs, servers in France. | 1 bot per account, 315 MB RAM, 0.25 vCPU, 715 MB storage, no sleep, no card. Must be renewed by hand in the panel every 4 days (free), or the bot is suspended. |
 | [AlwaysData](https://www.alwaysdata.com) | Multi-language hosting. | 1 GB storage. |
 | [AwardSpace](https://www.awardspace.com) | PHP/MySQL hosting. | 1 GB storage. |
 | [Back4app](https://www.back4app.com/pricing/backend-as-a-service) | Managed Parse backend with APIs and file storage. | 25,000 requests, 250 MB database, 1 GB files and 1 GB transfer. |
